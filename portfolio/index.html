@@ -1,0 +1,1382 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My page title</title>
+    <meta name="description" content="Short, unique description of web page. Often used as the snippet shown in search results. About 120 characters is ideal.">
+
+    <!-- Preload large background image file below. -->
+
+
+
+    <!-- Link to Tailwind CSS CDN -->
+    <script src="index%20old_files/browser@4_6dzD"></script><style>/*! tailwindcss v4.3.5 | MIT License | https://tailwindcss.com */
+@layer properties;
+@layer theme, base, components, utilities;
+@layer theme {
+  :root, :host {
+    --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Noto Sans', Arial,
+    sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New',
+    monospace;
+    --color-blue-700: oklch(48.8% 0.243 264.376);
+    --color-blue-900: oklch(37.9% 0.146 265.522);
+    --color-slate-50: oklch(98.4% 0.003 247.858);
+    --color-slate-700: oklch(37.2% 0.044 257.287);
+    --color-slate-800: oklch(27.9% 0.041 260.031);
+    --color-slate-900: oklch(20.8% 0.042 265.755);
+    --color-black: #000;
+    --color-white: #fff;
+    --spacing: 0.25rem;
+    --container-6xl: 72rem;
+    --text-sm: 0.875rem;
+    --text-sm--line-height: calc(1.25 / 0.875);
+    --text-base: 1rem;
+    --text-base--line-height: calc(1.5 / 1);
+    --text-lg: 1.125rem;
+    --text-lg--line-height: calc(1.75 / 1.125);
+    --text-xl: 1.25rem;
+    --text-xl--line-height: calc(1.75 / 1.25);
+    --text-2xl: 1.5rem;
+    --text-2xl--line-height: calc(2 / 1.5);
+    --text-3xl: 1.875rem;
+    --text-3xl--line-height: calc(2.25 / 1.875);
+    --text-4xl: 2.25rem;
+    --text-4xl--line-height: calc(2.5 / 2.25);
+    --text-5xl: 3rem;
+    --text-5xl--line-height: 1;
+    --text-6xl: 3.75rem;
+    --text-6xl--line-height: 1;
+    --font-weight-normal: 400;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+    --tracking-tight: -0.025em;
+    --leading-tight: 1.25;
+    --leading-snug: 1.375;
+    --leading-normal: 1.5;
+    --leading-relaxed: 1.625;
+    --radius-md: 0.375rem;
+    --radius-lg: 0.5rem;
+    --radius-xl: 0.75rem;
+    --default-transition-duration: 150ms;
+    --default-transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    --default-font-family: var(--font-sans);
+    --default-mono-font-family: var(--font-mono);
+  }
+}
+@layer base {
+  *, ::after, ::before, ::backdrop, ::file-selector-button {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    border: 0 solid;
+  }
+  html, :host {
+    line-height: 1.5;
+    -webkit-text-size-adjust: 100%;
+    tab-size: 4;
+    font-family: var(--default-font-family, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Noto Sans', Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji');
+    font-feature-settings: var(--default-font-feature-settings, normal);
+    font-variation-settings: var(--default-font-variation-settings, normal);
+    -webkit-tap-highlight-color: transparent;
+  }
+  hr {
+    height: 0;
+    color: inherit;
+    border-top-width: 1px;
+  }
+  abbr:where([title]) {
+    -webkit-text-decoration: underline dotted;
+    text-decoration: underline dotted;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-size: inherit;
+    font-weight: inherit;
+  }
+  a {
+    color: inherit;
+    -webkit-text-decoration: inherit;
+    text-decoration: inherit;
+  }
+  b, strong {
+    font-weight: bolder;
+  }
+  code, kbd, samp, pre {
+    font-family: var(--default-mono-font-family, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace);
+    font-feature-settings: var(--default-mono-font-feature-settings, normal);
+    font-variation-settings: var(--default-mono-font-variation-settings, normal);
+    font-size: 1em;
+  }
+  small {
+    font-size: 80%;
+  }
+  sub, sup {
+    font-size: 75%;
+    line-height: 0;
+    position: relative;
+    vertical-align: baseline;
+  }
+  sub {
+    bottom: -0.25em;
+  }
+  sup {
+    top: -0.5em;
+  }
+  table {
+    text-indent: 0;
+    border-color: inherit;
+    border-collapse: collapse;
+  }
+  :-moz-focusring:where(:not(iframe)) {
+    outline: auto;
+  }
+  progress {
+    vertical-align: baseline;
+  }
+  summary {
+    display: list-item;
+  }
+  ol, ul, menu {
+    list-style: none;
+  }
+  img, svg, video, canvas, audio, iframe, embed, object {
+    display: block;
+    vertical-align: middle;
+  }
+  img, video {
+    max-width: 100%;
+    height: auto;
+  }
+  button, input, select, optgroup, textarea, ::file-selector-button {
+    font: inherit;
+    font-feature-settings: inherit;
+    font-variation-settings: inherit;
+    letter-spacing: inherit;
+    color: inherit;
+    border-radius: 0;
+    background-color: transparent;
+    opacity: 1;
+  }
+  :where(select:is([multiple], [size])) optgroup {
+    font-weight: bolder;
+  }
+  :where(select:is([multiple], [size])) optgroup option {
+    padding-inline-start: 20px;
+  }
+  ::file-selector-button {
+    margin-inline-end: 4px;
+  }
+  ::placeholder {
+    opacity: 1;
+  }
+  @supports (not (-webkit-appearance: -apple-pay-button))  or (contain-intrinsic-size: 1px) {
+    ::placeholder {
+      color: currentcolor;
+      @supports (color: color-mix(in lab, red, red)) {
+        color: color-mix(in oklab, currentcolor 50%, transparent);
+      }
+    }
+  }
+  textarea {
+    resize: vertical;
+  }
+  ::-webkit-search-decoration {
+    -webkit-appearance: none;
+  }
+  ::-webkit-date-and-time-value {
+    min-height: 1lh;
+    text-align: inherit;
+  }
+  ::-webkit-datetime-edit {
+    display: inline-flex;
+  }
+  ::-webkit-datetime-edit-fields-wrapper {
+    padding: 0;
+  }
+  ::-webkit-datetime-edit, ::-webkit-datetime-edit-year-field, ::-webkit-datetime-edit-month-field, ::-webkit-datetime-edit-day-field, ::-webkit-datetime-edit-hour-field, ::-webkit-datetime-edit-minute-field, ::-webkit-datetime-edit-second-field, ::-webkit-datetime-edit-millisecond-field, ::-webkit-datetime-edit-meridiem-field {
+    padding-block: 0;
+  }
+  ::-webkit-calendar-picker-indicator {
+    line-height: 1;
+  }
+  :-moz-ui-invalid {
+    box-shadow: none;
+  }
+  button, input:where([type='button'], [type='reset'], [type='submit']), ::file-selector-button {
+    appearance: button;
+  }
+  ::-webkit-inner-spin-button, ::-webkit-outer-spin-button {
+    height: auto;
+  }
+  [hidden]:where(:not([hidden='until-found'])) {
+    display: none !important;
+  }
+}
+@layer utilities {
+  .rounded-lg {
+    border-radius: var(--radius-lg);
+  }
+  .rounded-md {
+    border-radius: var(--radius-md);
+  }
+  .border-slate-900 {
+    border-color: var(--color-slate-900);
+  }
+  .bg-black {
+    background-color: var(--color-black);
+  }
+  .bg-slate-50 {
+    background-color: var(--color-slate-50);
+  }
+  .bg-slate-900 {
+    background-color: var(--color-slate-900);
+  }
+  .bg-white {
+    background-color: var(--color-white);
+  }
+  .text-2xl {
+    font-size: var(--text-2xl);
+    line-height: var(--tw-leading, var(--text-2xl--line-height));
+  }
+  .font-bold {
+    --tw-font-weight: var(--font-weight-bold);
+    font-weight: var(--font-weight-bold);
+  }
+  .tracking-\[-0\.025em\] {
+    --tw-tracking: -0.025em;
+    letter-spacing: -0.025em;
+  }
+  .tracking-\[-0\.050em\] {
+    --tw-tracking: -0.050em;
+    letter-spacing: -0.050em;
+  }
+  .text-black {
+    color: var(--color-black);
+  }
+  .text-blue-700 {
+    color: var(--color-blue-700);
+  }
+  .text-slate-700 {
+    color: var(--color-slate-700);
+  }
+  .text-slate-900 {
+    color: var(--color-slate-900);
+  }
+  .text-white {
+    color: var(--color-white);
+  }
+  @media (hover: hover) {
+    .hover\:border-slate-800:hover {
+      border-color: var(--color-slate-800);
+    }
+    .hover\:bg-slate-800:hover {
+      background-color: var(--color-slate-800);
+    }
+    .hover\:text-blue-900:hover {
+      color: var(--color-blue-900);
+    }
+    .hover\:text-slate-800:hover {
+      color: var(--color-slate-800);
+    }
+  }
+  @media (width >= 48rem) {
+    .md\:text-3xl {
+      font-size: var(--text-3xl);
+      line-height: var(--tw-leading, var(--text-3xl--line-height));
+    }
+  }
+}
+@layer components {
+  .hero {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    padding-inline: calc(var(--spacing) * 6);
+    padding-block: calc(var(--spacing) * 16);
+    @media (width >= 48rem) {
+      padding-inline: calc(var(--spacing) * 12);
+    }
+    @media (width >= 48rem) {
+      padding-block: calc(var(--spacing) * 20);
+    }
+  }
+  .hero-split-grid {
+    margin-inline: auto;
+    display: grid;
+    width: 100%;
+    max-width: var(--container-6xl);
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+    align-items: center;
+    gap: calc(var(--spacing) * 10);
+    @media (width >= 64rem) {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    @media (width >= 64rem) {
+      gap: calc(var(--spacing) * 16);
+    }
+  }
+  .hero-content {
+    width: 100%;
+    min-width: 0px;
+  }
+  .hero-split-image {
+    display: block;
+    height: auto;
+    width: 100%;
+  }
+  .hero-min-height {
+    min-height: 480px;
+    @media (width >= 48rem) {
+      min-height: 85vh;
+    }
+  }
+  .hero h1 {
+    font-family: var(--font-sans);
+    font-size: var(--text-4xl);
+    line-height: var(--tw-leading, var(--text-4xl--line-height));
+    --tw-leading: 1.1;
+    line-height: 1.1;
+    --tw-font-weight: var(--font-weight-normal);
+    font-weight: var(--font-weight-normal);
+    --tw-tracking: var(--tracking-tight);
+    letter-spacing: var(--tracking-tight);
+    @media (width >= 48rem) {
+      font-size: var(--text-5xl);
+      line-height: var(--tw-leading, var(--text-5xl--line-height));
+    }
+    @media (width >= 80rem) {
+      font-size: var(--text-6xl);
+      line-height: var(--tw-leading, var(--text-6xl--line-height));
+    }
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+  }
+  .hero h2 {
+    margin-top: calc(var(--spacing) * 6);
+    font-family: var(--font-sans);
+    font-size: var(--text-lg);
+    line-height: var(--tw-leading, var(--text-lg--line-height));
+    --tw-leading: var(--leading-snug);
+    line-height: var(--leading-snug);
+    --tw-font-weight: var(--font-weight-normal);
+    font-weight: var(--font-weight-normal);
+    @media (width >= 48rem) {
+      font-size: var(--text-xl);
+      line-height: var(--tw-leading, var(--text-xl--line-height));
+    }
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+  }
+  .hero-badge {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    display: inline-block;
+    padding-inline: calc(var(--spacing) * 3);
+    padding-block: calc(var(--spacing) * 1.5);
+    font-size: var(--text-sm);
+    line-height: var(--tw-leading, var(--text-sm--line-height));
+    --tw-font-weight: var(--font-weight-normal);
+    font-weight: var(--font-weight-normal);
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+  }
+  .hero-content:has(> .hero-badge) {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-self: stretch;
+    padding-block: calc(var(--spacing) * 16);
+  }
+  .hero-split-grid:has(.hero-badge) {
+    align-self: stretch;
+  }
+  .hero-buttons {
+    margin-top: calc(var(--spacing) * 10);
+    display: flex;
+    flex-wrap: wrap;
+    gap: calc(var(--spacing) * 4);
+    @media (width >= 48rem) {
+      column-gap: calc(var(--spacing) * 6);
+    }
+  }
+  .hero-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: calc(var(--spacing) * 2);
+    border-style: var(--tw-border-style);
+    border-width: 2px;
+    border-color: transparent;
+    padding-inline: calc(var(--spacing) * 7);
+    padding-block: calc(var(--spacing) * 3);
+    font-size: var(--text-base);
+    line-height: var(--tw-leading, var(--text-base--line-height));
+    --tw-font-weight: var(--font-weight-semibold);
+    font-weight: var(--font-weight-semibold);
+    text-decoration-line: none;
+    transition-property: color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;
+    transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
+    transition-duration: var(--tw-duration, var(--default-transition-duration));
+    --tw-duration: 200ms;
+    transition-duration: 200ms;
+    &:focus-visible {
+      outline-offset: 4px;
+    }
+  }
+  .hero-button-secondary {
+    background-color: transparent;
+  }
+  .three-col {
+    width: 100%;
+    padding-inline: calc(var(--spacing) * 6);
+    padding-block: calc(var(--spacing) * 16);
+    @media (width >= 48rem) {
+      padding-inline: calc(var(--spacing) * 12);
+    }
+    @media (width >= 48rem) {
+      padding-block: calc(var(--spacing) * 24);
+    }
+  }
+  .three-col-intro {
+    margin-inline: auto;
+    margin-bottom: calc(var(--spacing) * 12);
+    max-width: 60ch;
+    text-align: center;
+    font-size: var(--text-lg);
+    line-height: var(--tw-leading, var(--text-lg--line-height));
+    @media (width >= 48rem) {
+      margin-bottom: calc(var(--spacing) * 16);
+    }
+  }
+  .three-col-intro h2 {
+    font-size: var(--text-4xl);
+    line-height: var(--tw-leading, var(--text-4xl--line-height));
+    --tw-leading: var(--leading-tight);
+    line-height: var(--leading-tight);
+    --tw-font-weight: var(--font-weight-normal);
+    font-weight: var(--font-weight-normal);
+    --tw-tracking: var(--tracking-tight);
+    letter-spacing: var(--tracking-tight);
+    @media (width >= 48rem) {
+      font-size: var(--text-5xl);
+      line-height: var(--tw-leading, var(--text-5xl--line-height));
+    }
+  }
+  .three-col-intro p {
+    margin-top: calc(var(--spacing) * 3);
+    font-size: var(--text-xl);
+    line-height: var(--tw-leading, var(--text-xl--line-height));
+    --tw-leading: var(--leading-relaxed);
+    line-height: var(--leading-relaxed);
+  }
+  .three-col-intro-left .three-col-intro {
+    max-width: 460px;
+    text-align: left;
+    @media (width >= 64rem) {
+      max-width: 1356px;
+    }
+  }
+  .three-col-intro-left .three-col-intro > * {
+    max-width: 60ch;
+  }
+  .three-col-grid {
+    margin-inline: auto;
+    display: grid;
+    width: 100%;
+    max-width: 460px;
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+    gap: calc(var(--spacing) * 12);
+    @media (width >= 64rem) {
+      max-width: 1356px;
+    }
+    @media (width >= 64rem) {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+    @media (width >= 64rem) {
+      column-gap: calc(var(--spacing) * 16);
+    }
+    @media (width >= 64rem) {
+      row-gap: calc(var(--spacing) * 16);
+    }
+  }
+  .three-col-card {
+    display: flex;
+    flex-direction: column;
+  }
+  .three-col-card img {
+    display: block;
+    height: auto;
+    width: 100%;
+  }
+  .three-col-card h3 {
+    margin-top: calc(var(--spacing) * 5);
+    font-size: var(--text-xl);
+    line-height: var(--tw-leading, var(--text-xl--line-height));
+    --tw-leading: var(--leading-snug);
+    line-height: var(--leading-snug);
+    --tw-font-weight: var(--font-weight-normal);
+    font-weight: var(--font-weight-normal);
+    @media (width >= 48rem) {
+      font-size: var(--text-2xl);
+      line-height: var(--tw-leading, var(--text-2xl--line-height));
+    }
+  }
+  .three-col-card p {
+    margin-top: calc(var(--spacing) * 2);
+    font-size: var(--text-lg);
+    line-height: var(--tw-leading, var(--text-lg--line-height));
+    --tw-leading: var(--leading-normal);
+    line-height: var(--leading-normal);
+  }
+  .three-col-card-bg .three-col-card {
+    overflow: hidden;
+    border-radius: var(--radius-xl);
+  }
+  .three-col-card-bg .three-col-card-body {
+    padding-inline: calc(var(--spacing) * 6);
+    padding-bottom: calc(var(--spacing) * 6);
+  }
+  .three-col-icon {
+    display: block;
+    flex-shrink: 0;
+  }
+  .three-col-card-bg .three-col-icon {
+    margin-inline: calc(var(--spacing) * 6);
+    margin-top: calc(var(--spacing) * 6);
+  }
+  .three-col-bordered .three-col-card {
+    padding: calc(var(--spacing) * 4);
+  }
+  .three-col-bordered .three-col-card-body {
+    padding-inline: 0px;
+    padding-bottom: 0px;
+  }
+  .three-col-bordered .three-col-icon {
+    margin: 0px;
+  }
+  .three-col-bordered .three-col-card.rounded-xl img, .three-col-bordered .three-col-card.rounded-xl .three-col-image {
+    border-radius: var(--radius-lg);
+  }
+  .three-col-image {
+    display: block;
+    overflow: hidden;
+  }
+  .three-col-image img, .three-col-icon {
+    transition: transform 300ms ease-out, filter 300ms ease-out;
+  }
+  .three-col-card:has(.three-col-button) {
+    position: relative;
+  }
+  .three-col-button::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+  }
+  .three-col-card:has(.three-col-button:hover) .three-col-image img, .three-col-card:has(.three-col-button:focus-visible) .three-col-image img {
+    transform: scale(1.05);
+    filter: brightness(0.85);
+  }
+  .three-col-card:has(.three-col-button:hover) .three-col-icon, .three-col-card:has(.three-col-button:focus-visible) .three-col-icon {
+    transform: scale(1.1);
+  }
+  .three-col-bordered .three-col-card {
+    transition: translate 300ms ease-out, box-shadow 300ms ease-out;
+  }
+  .three-col-bordered .three-col-card:has(.three-col-button:hover), .three-col-bordered .three-col-card:has(.three-col-button:focus-visible) {
+    translate: 0 -4px;
+  }
+  .three-col-bordered .three-col-card:not([class*="shadow"]):has(.three-col-button:hover), .three-col-bordered .three-col-card:not([class*="shadow"]):has(.three-col-button:focus-visible) {
+    box-shadow: 0 12px 24px -8px rgb(0 0 0 / 0.2);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .three-col-card .three-col-image img, .three-col-card .three-col-icon {
+      transform: none !important;
+    }
+    .three-col-bordered .three-col-card {
+      translate: none !important;
+    }
+  }
+  .three-col-card-body {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+  }
+  .three-col-buttons {
+    margin-top: auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: calc(var(--spacing) * 4);
+    padding-top: calc(var(--spacing) * 6);
+  }
+  .three-col-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: calc(var(--spacing) * 2);
+    border-style: var(--tw-border-style);
+    border-width: 2px;
+    border-color: transparent;
+    padding-inline: calc(var(--spacing) * 7);
+    padding-block: calc(var(--spacing) * 3);
+    font-size: var(--text-base);
+    line-height: var(--tw-leading, var(--text-base--line-height));
+    --tw-font-weight: var(--font-weight-semibold);
+    font-weight: var(--font-weight-semibold);
+    text-decoration-line: none;
+    transition-property: color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;
+    transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
+    transition-duration: var(--tw-duration, var(--default-transition-duration));
+    --tw-duration: 200ms;
+    transition-duration: 200ms;
+    &:focus-visible {
+      outline-offset: 4px;
+    }
+  }
+  .three-col-button-icon {
+    width: calc(var(--spacing) * 5);
+    height: calc(var(--spacing) * 5);
+    flex-shrink: 0;
+    transition-property: transform, translate, scale, rotate;
+    transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
+    transition-duration: var(--tw-duration, var(--default-transition-duration));
+    --tw-duration: 200ms;
+    transition-duration: 200ms;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .three-col-button:hover .three-col-icon-nudge-right {
+      --tw-translate-x: calc(var(--spacing) * 0.75);
+      translate: var(--tw-translate-x) var(--tw-translate-y);
+    }
+    .three-col-button:hover .three-col-icon-nudge-up-right {
+      --tw-translate-x: calc(var(--spacing) * 0.5);
+      --tw-translate-y: calc(var(--spacing) * -0.5);
+      translate: var(--tw-translate-x) var(--tw-translate-y);
+    }
+  }
+  .three-col-intro h2, .three-col-intro p, .three-col-card h3, .three-col-card p {
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+  }
+  .three-col-badge {
+    margin-bottom: calc(var(--spacing) * 5);
+    display: inline-block;
+    padding-inline: calc(var(--spacing) * 3);
+    padding-block: calc(var(--spacing) * 1.5);
+    font-size: var(--text-sm);
+    line-height: var(--tw-leading, var(--text-sm--line-height));
+    --tw-font-weight: var(--font-weight-normal);
+    font-weight: var(--font-weight-normal);
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+  }
+  .three-col .three-col-badge + * {
+    margin-top: 0px;
+  }
+  .one-col {
+    width: 100%;
+    padding-inline: calc(var(--spacing) * 6);
+    padding-block: calc(var(--spacing) * 16);
+    @media (width >= 48rem) {
+      padding-inline: calc(var(--spacing) * 12);
+    }
+    @media (width >= 48rem) {
+      padding-block: calc(var(--spacing) * 24);
+    }
+  }
+  .one-col-content {
+    margin-inline: auto;
+    width: 100%;
+    font-size: var(--text-lg);
+    line-height: var(--tw-leading, var(--text-lg--line-height));
+    @media (width >= 48rem) {
+      max-width: 112ch;
+    }
+  }
+  .one-col-centre {
+    text-align: center;
+  }
+  .one-col h2 {
+    font-size: var(--text-4xl);
+    line-height: var(--tw-leading, var(--text-4xl--line-height));
+    --tw-leading: var(--leading-tight);
+    line-height: var(--leading-tight);
+    --tw-font-weight: var(--font-weight-normal);
+    font-weight: var(--font-weight-normal);
+    --tw-tracking: var(--tracking-tight);
+    letter-spacing: var(--tracking-tight);
+    @media (width >= 48rem) {
+      font-size: var(--text-5xl);
+      line-height: var(--tw-leading, var(--text-5xl--line-height));
+    }
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+  }
+  .one-col p {
+    margin-top: calc(var(--spacing) * 5);
+    font-size: var(--text-xl);
+    line-height: var(--tw-leading, var(--text-xl--line-height));
+    --tw-leading: var(--leading-relaxed);
+    line-height: var(--leading-relaxed);
+    @media (width >= 48rem) {
+      font-size: var(--text-2xl);
+      line-height: var(--tw-leading, var(--text-2xl--line-height));
+    }
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+  }
+  .one-col h2 + p {
+    margin-top: calc(var(--spacing) * 3);
+  }
+  .one-col-image {
+    margin-top: calc(var(--spacing) * 6);
+    display: block;
+    height: auto;
+    width: 100%;
+  }
+  .one-col-image + p {
+    margin-top: calc(var(--spacing) * 6);
+  }
+  .one-col-content > :first-child {
+    margin-top: 0px;
+  }
+  .one-col-link {
+    text-decoration-line: underline;
+    text-decoration-thickness: 0.11em;
+    text-underline-offset: 0.3em;
+    transition-property: color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;
+    transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
+    transition-duration: var(--tw-duration, var(--default-transition-duration));
+  }
+  .one-col-link:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+    border-radius: 2px;
+  }
+  .one-col-badge {
+    margin-bottom: calc(var(--spacing) * 5);
+    display: inline-block;
+    padding-inline: calc(var(--spacing) * 3);
+    padding-block: calc(var(--spacing) * 1.5);
+    font-size: var(--text-sm);
+    line-height: var(--tw-leading, var(--text-sm--line-height));
+    --tw-font-weight: var(--font-weight-normal);
+    font-weight: var(--font-weight-normal);
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+  }
+  .one-col .one-col-badge + * {
+    margin-top: 0px;
+  }
+  .one-col-buttons {
+    margin-top: calc(var(--spacing) * 8);
+    display: flex;
+    flex-wrap: wrap;
+    gap: calc(var(--spacing) * 4);
+    @media (width >= 48rem) {
+      column-gap: calc(var(--spacing) * 6);
+    }
+  }
+  .one-col-centre .one-col-buttons {
+    justify-content: center;
+  }
+  .one-col-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: calc(var(--spacing) * 2);
+    border-style: var(--tw-border-style);
+    border-width: 2px;
+    border-color: transparent;
+    padding-inline: calc(var(--spacing) * 7);
+    padding-block: calc(var(--spacing) * 3);
+    font-size: var(--text-base);
+    line-height: var(--tw-leading, var(--text-base--line-height));
+    --tw-font-weight: var(--font-weight-semibold);
+    font-weight: var(--font-weight-semibold);
+    text-decoration-line: none;
+    transition-property: color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;
+    transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
+    transition-duration: var(--tw-duration, var(--default-transition-duration));
+    --tw-duration: 200ms;
+    transition-duration: 200ms;
+    &:focus-visible {
+      outline-offset: 4px;
+    }
+  }
+  .one-col-button-icon {
+    width: calc(var(--spacing) * 5);
+    height: calc(var(--spacing) * 5);
+    flex-shrink: 0;
+    transition-property: transform, translate, scale, rotate;
+    transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
+    transition-duration: var(--tw-duration, var(--default-transition-duration));
+    --tw-duration: 200ms;
+    transition-duration: 200ms;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .one-col-button:hover .one-col-icon-nudge-right {
+      --tw-translate-x: calc(var(--spacing) * 0.75);
+      translate: var(--tw-translate-x) var(--tw-translate-y);
+    }
+    .one-col-button:hover .one-col-icon-nudge-up-right {
+      --tw-translate-x: calc(var(--spacing) * 0.5);
+      --tw-translate-y: calc(var(--spacing) * -0.5);
+      translate: var(--tw-translate-x) var(--tw-translate-y);
+    }
+  }
+}
+@property --tw-font-weight {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-tracking {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-leading {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-border-style {
+  syntax: "*";
+  inherits: false;
+  initial-value: solid;
+}
+@property --tw-duration {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-translate-x {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+@property --tw-translate-y {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+@property --tw-translate-z {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+@layer properties {
+  @supports ((-webkit-hyphens: none) and (not (margin-trim: block))) or ((-moz-orient: inline) and (not (color:rgb(from red r g b)))) {
+    *, ::before, ::after, ::backdrop {
+      --tw-font-weight: initial;
+      --tw-tracking: initial;
+      --tw-leading: initial;
+      --tw-border-style: solid;
+      --tw-duration: initial;
+      --tw-translate-x: 0;
+      --tw-translate-y: 0;
+      --tw-translate-z: 0;
+    }
+  }
+}
+</style>
+
+    <!-- Paste all CSS styles here -->
+    <style type="text/tailwindcss">
+/* ===== Hero (split) ===== */
+
+@layer components {
+
+    .hero {
+        @apply flex w-full items-center justify-center px-6 py-16 md:px-12 md:py-20;
+    }
+
+    /* Two columns from lg (1024px): text and image side by side,
+       vertically centred. Below lg they stack, text first. */
+    .hero-split-grid {
+        @apply mx-auto grid w-full max-w-6xl grid-cols-1 items-center gap-10 lg:grid-cols-2 lg:gap-16;
+    }
+
+    .hero-content {
+        @apply w-full min-w-0;
+    }
+
+    /* Image: fills its column at its natural 4:3 shape */
+    .hero-split-image {
+        @apply block h-auto w-full;
+    }
+
+    .hero-min-height {
+        @apply min-h-[480px] md:min-h-[85vh];
+    }
+
+    .hero h1 {
+        @apply font-sans text-4xl font-normal leading-[1.1] tracking-tight md:text-5xl xl:text-6xl;
+        overflow-wrap: anywhere;
+        white-space: pre-wrap;
+    }
+
+    .hero h2 {
+        @apply mt-6 font-sans text-lg font-normal leading-snug md:text-xl;
+        overflow-wrap: anywhere;
+        white-space: pre-wrap;
+    }
+
+    /* Badge: a short label pinned near the top of the hero, while
+       the headings and buttons stay centred. Its shape and colours
+       are classes in the HTML. */
+    .hero-badge {
+        @apply absolute top-0 left-0 inline-block px-3 py-1.5 text-sm font-normal;
+        overflow-wrap: anywhere;
+        white-space: pre-wrap;
+    }
+
+    /* With a badge, the text area fills the hero's height (the badge
+       sits at its top) and keeps room above and below the headings. */
+    .hero-content:has(> .hero-badge) {
+        @apply relative flex flex-col justify-center self-stretch py-16;
+    }
+
+    /* The split hero's text column fills the hero's height, so the
+       badge can sit at the top of the hero. */
+    .hero-split-grid:has(.hero-badge) {
+        @apply self-stretch;
+    }
+
+    /* Buttons: links styled as buttons */
+    .hero-buttons {
+        @apply mt-10 flex flex-wrap gap-4 md:gap-x-6;
+    }
+
+    .hero-button {
+        @apply inline-flex items-center justify-center gap-2 border-2 border-transparent px-7 py-3 text-base font-semibold no-underline transition-colors duration-200 focus-visible:outline-offset-4;
+    }
+
+    .hero-button-secondary {
+        @apply bg-transparent;
+    }
+
+}
+
+   /* ===== Three-column section ===== */
+
+@layer components {
+
+    .three-col {
+        @apply w-full px-6 py-16 md:px-12 md:py-24;
+    }
+
+    /* Intro: centred above the columns. Width is measured in
+       characters (60ch is about 600px at this 18px text size). */
+    .three-col-intro {
+        @apply mx-auto mb-12 max-w-[60ch] text-center text-lg md:mb-16;
+    }
+
+    .three-col-intro h2 {
+        @apply text-4xl md:text-5xl font-normal leading-tight tracking-tight;
+    }
+
+    .three-col-intro p {
+        @apply mt-3 text-xl leading-relaxed;
+    }
+
+    /* "Intro alignment: Left": add three-col-intro-left to the section.
+       The intro lines up with the left edge of the cards, and its
+       text stays a readable width. */
+    .three-col-intro-left .three-col-intro {
+        @apply max-w-[460px] text-left lg:max-w-[1356px];
+    }
+
+    .three-col-intro-left .three-col-intro > * {
+        @apply max-w-[60ch];
+    }
+
+    /* Three columns from lg (1024px). Below that, one centred
+       column no wider than the images (460px), so they never stretch. */
+    .three-col-grid {
+        @apply mx-auto grid w-full max-w-[460px] grid-cols-1 gap-12 lg:max-w-[1356px] lg:grid-cols-3 lg:gap-x-16 lg:gap-y-16;
+    }
+
+    .three-col-card {
+        @apply flex flex-col;
+    }
+
+    .three-col-card img {
+        @apply block h-auto w-full;
+    }
+
+    .three-col-card h3 {
+        @apply mt-5 text-xl md:text-2xl font-normal leading-snug;
+    }
+
+    .three-col-card p {
+        @apply mt-2 text-lg leading-normal;
+    }
+
+    /* Column background: coloured cards with padding and rounded corners;
+       the image runs edge to edge across the top. */
+    .three-col-card-bg .three-col-card {
+        @apply overflow-hidden rounded-xl;
+    }
+
+    .three-col-card-bg .three-col-card-body {
+        @apply px-6 pb-6;
+    }
+
+    /* Card icons: shown instead of the image. Size and colour are
+       classes in the HTML. */
+    .three-col-icon {
+        @apply block shrink-0;
+    }
+
+    .three-col-card-bg .three-col-icon {
+        @apply mx-6 mt-6;
+    }
+
+    /* Card borders: add three-col-bordered to the section. The card gets
+       padding, so the image sits inside the border. Thickness, corners,
+       shadow and colours are classes on each card in the HTML. */
+    .three-col-bordered .three-col-card {
+        @apply p-4;
+    }
+
+    .three-col-bordered .three-col-card-body {
+        @apply px-0 pb-0;
+    }
+
+    .three-col-bordered .three-col-icon {
+        @apply m-0;
+    }
+
+    /* Rounded cards: slightly smaller rounded corners on the image */
+    .three-col-bordered .three-col-card.rounded-xl img,
+    .three-col-bordered .three-col-card.rounded-xl .three-col-image {
+        @apply rounded-lg;
+    }
+
+    /* The image sits in a frame, so it can zoom within it on hover. */
+    .three-col-image {
+        @apply block overflow-hidden;
+    }
+
+    .three-col-image img,
+    .three-col-icon {
+        transition: transform 300ms ease-out, filter 300ms ease-out;
+    }
+
+    /* Whole card is a link: the button's clickable area stretches
+       over the card. Hovering anywhere on it (or tabbing to the
+       button) zooms and darkens the image, or enlarges the icon. */
+    .three-col-card:has(.three-col-button) {
+        @apply relative;
+    }
+
+    .three-col-button::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+    }
+
+    .three-col-card:has(.three-col-button:hover) .three-col-image img,
+    .three-col-card:has(.three-col-button:focus-visible) .three-col-image img {
+        transform: scale(1.05);
+        filter: brightness(0.85);
+    }
+
+    .three-col-card:has(.three-col-button:hover) .three-col-icon,
+    .three-col-card:has(.three-col-button:focus-visible) .three-col-icon {
+        transform: scale(1.1);
+    }
+
+    /* Bordered cards also lift slightly. Cards without a shadow
+       get a soft one while lifted. */
+    .three-col-bordered .three-col-card {
+        transition: translate 300ms ease-out, box-shadow 300ms ease-out;
+    }
+
+    .three-col-bordered .three-col-card:has(.three-col-button:hover),
+    .three-col-bordered .three-col-card:has(.three-col-button:focus-visible) {
+        translate: 0 -4px;
+    }
+
+    .three-col-bordered .three-col-card:not([class*="shadow"]):has(.three-col-button:hover),
+    .three-col-bordered .three-col-card:not([class*="shadow"]):has(.three-col-button:focus-visible) {
+        box-shadow: 0 12px 24px -8px rgb(0 0 0 / 0.2);
+    }
+
+    /* Reduced motion: keep the darkening and shadow, drop the
+       zoom and lift */
+    @media (prefers-reduced-motion: reduce) {
+        .three-col-card .three-col-image img,
+        .three-col-card .three-col-icon {
+            transform: none !important;
+        }
+
+        .three-col-bordered .three-col-card {
+            translate: none !important;
+        }
+    }
+
+    /* Card buttons: the last item in each card. The card body stretches,
+       so buttons line up along the bottom of each row of cards. */
+    .three-col-card-body {
+        @apply flex flex-1 flex-col;
+    }
+
+    .three-col-buttons {
+        @apply mt-auto flex flex-wrap gap-4 pt-6;
+    }
+
+    /* A link styled as a button; its shape and colours are classes in the HTML. */
+    .three-col-button {
+        @apply inline-flex items-center justify-center gap-2 border-2 border-transparent px-7 py-3 text-base font-semibold no-underline transition-colors duration-200 focus-visible:outline-offset-4;
+    }
+
+    /* Optional icon after the button text */
+    .three-col-button-icon {
+        @apply size-5 shrink-0 transition-transform duration-200;
+    }
+
+    /* Arrows nudge in their direction on hover */
+    .three-col-button:hover .three-col-icon-nudge-right {
+        @apply motion-safe:translate-x-0.75;
+    }
+
+    .three-col-button:hover .three-col-icon-nudge-up-right {
+        @apply motion-safe:translate-x-0.5 motion-safe:-translate-y-0.5;
+    }
+
+    /* Edited text stays plain and wraps safely */
+    .three-col-intro h2,
+    .three-col-intro p,
+    .three-col-card h3,
+    .three-col-card p {
+        overflow-wrap: anywhere;
+        white-space: pre-wrap;
+    }
+
+
+    /* Badge: a short label above the H2. Its shape, weight and
+       colours are classes in the HTML. */
+    .three-col-badge {
+        @apply mb-5 inline-block px-3 py-1.5 text-sm font-normal;
+        overflow-wrap: anywhere;
+        white-space: pre-wrap;
+    }
+
+    .three-col .three-col-badge + * {
+        @apply mt-0;
+    }
+
+}
+
+
+/* ===== One-column section ===== */
+
+@layer components {
+
+    .one-col {
+        @apply w-full px-6 py-16 md:px-12 md:py-24;
+    }
+
+    /* Single column, at most 112ch wide (about 1270px, measured
+       at 18px text) from the md breakpoint. */
+    .one-col-content {
+        @apply mx-auto w-full text-lg md:max-w-[112ch];
+    }
+
+    .one-col-centre {
+        @apply text-center;
+    }
+
+    .one-col h2 {
+        @apply text-4xl md:text-5xl font-normal leading-tight tracking-tight;
+        overflow-wrap: anywhere;
+        white-space: pre-wrap;
+    }
+
+    .one-col p {
+        @apply mt-5 text-xl leading-relaxed md:text-2xl;
+        overflow-wrap: anywhere;
+        white-space: pre-wrap;
+    }
+
+    .one-col h2 + p {
+        @apply mt-3;
+    }
+
+    /* Image: fills the column and scales down */
+    .one-col-image {
+        @apply mt-6 block h-auto w-full;
+    }
+
+    .one-col-image + p {
+        @apply mt-6;
+    }
+
+    /* Whatever comes first starts at the top */
+    .one-col-content > :first-child {
+        @apply mt-0;
+    }
+
+    /* Link: underlined in both states; its colours are classes in the HTML.
+       Thickness and offset are in em, so they scale with the text. */
+    .one-col-link {
+        @apply underline decoration-[length:0.11em] underline-offset-[0.3em] transition-colors;
+    }
+
+    .one-col-link:focus-visible {
+        outline: 2px solid currentColor;
+        outline-offset: 2px;
+        border-radius: 2px;
+    }
+
+
+    /* Badge: a short label above the H2. Its shape, weight and
+       colours are classes in the HTML. */
+    .one-col-badge {
+        @apply mb-5 inline-block px-3 py-1.5 text-sm font-normal;
+        overflow-wrap: anywhere;
+        white-space: pre-wrap;
+    }
+
+    .one-col .one-col-badge + * {
+        @apply mt-0;
+    }
+
+    /* Buttons: links styled as buttons, after the text. Their style,
+       shape and colours are classes in the HTML. */
+    .one-col-buttons {
+        @apply mt-8 flex flex-wrap gap-4 md:gap-x-6;
+    }
+
+    .one-col-centre .one-col-buttons {
+        @apply justify-center;
+    }
+
+    .one-col-button {
+        @apply inline-flex items-center justify-center gap-2 border-2 border-transparent px-7 py-3 text-base font-semibold no-underline transition-colors duration-200 focus-visible:outline-offset-4;
+    }
+
+    /* Optional icon after the button text */
+    .one-col-button-icon {
+        @apply size-5 shrink-0 transition-transform duration-200;
+    }
+
+    /* Arrows nudge in their direction on hover */
+    .one-col-button:hover .one-col-icon-nudge-right {
+        @apply motion-safe:translate-x-0.75;
+    }
+
+    .one-col-button:hover .one-col-icon-nudge-up-right {
+        @apply motion-safe:translate-x-0.5 motion-safe:-translate-y-0.5;
+    }
+
+}
+
+
+
+    </style>
+    <!-- End of CSS styles -->
+
+    
+    <!-- Paste Google Fonts below -->
+    
+
+</head>
+
+<body>
+
+    <!-- Paste hero block with <header> tag below-->
+    
+    <main>
+    <!-- Paste all sections below-->
+<!-- Hero (split) -->
+<header class="hero hero-min-height bg-slate-50">
+    <div class="hero-split-grid">
+
+        <div class="hero-content">
+            <p class="hero-badge rounded-md font-bold bg-black text-white">FRONTEND DEVELOPER</p>
+            <h1 class="font-bold text-slate-900 tracking-[-0.050em]">Lucas Esparza</h1>
+            <h2 class="text-slate-700 tracking-[-0.025em]">I am an innovative front-end developer who loves to build human-friendly interfaces.</h2>
+            <div class="hero-buttons">
+                <a href="../contact/index.html" class="hero-button rounded-lg bg-slate-900 text-white hover:bg-slate-800">Get in touch</a>
+                <a href="../index.html" class="hero-button hero-button-secondary rounded-lg border-slate-900 text-slate-900 hover:border-slate-800 hover:text-slate-800">View my work</a>
+            </div>
+        </div>
+
+        <div class="hero-split-media">
+            <img class="hero-split-image" src="index%20old_files/1200x900_6dzD.jpg" alt="placeholder image" fetchpriority="high">
+        </div>
+
+    </div>
+</header>
+
+
+<!-- One-column section -->
+<section class="one-col one-col-centre bg-white">
+    <div class="one-col-content">
+        <p class="text-black text-2xl md:text-3xl">
+            Below you can see some examples of my recent work. Check out my complete portfolio of <a href="../portfolio/index.html" class="one-col-link text-blue-700 hover:text-blue-900">web design</a> projects. Have a project you would like to discuss? <a href="../contact/index.html" class="one-col-link text-blue-700 hover:text-blue-900">Let's make something great together!</a></p>
+    </div>
+</section>
+
+<!-- Three-column section -->
+<section class="three-col bg-white">
+
+   
+    <div class="three-col-grid">
+
+        <article class="three-col-card">
+            <div class="three-col-image"><img src="../assets/img/project-fashion.jpg" alt="Fashion retailer project" loading="lazy" decoding="async"></div>
+            <div class="three-col-card-body">
+                <h3 class="text-black font-bold">Snazzy Fashion</h3>
+                <p class="text-black">A web page for a fashion retailer with a background video that plays in a continuous loop.</p>
+                <div class="three-col-buttons">
+                    <a href="fashion/index.html" class="three-col-button rounded-lg bg-slate-900 text-white hover:bg-slate-800">
+                        Learn more
+                        <svg class="three-col-button-icon three-col-icon-nudge-right" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"></path></svg>
+                    </a>
+                </div>
+            </div>
+        </article>
+
+        <article class="three-col-card">
+            <div class="three-col-image"><img src="../assets/img/project-smoothie.jpg" alt="placeholder image" loading="lazy" decoding="async"></div>
+            <div class="three-col-card-body">
+                <h3 class="text-black font-bold">Smooth Smoothies</h3>
+                <p class="text-black">A multi-column page layout and hero image with a tinted overlay.</p>
+                <div class="three-col-buttons">
+                    <a href="smoothies/index.html" class="three-col-button rounded-lg bg-slate-900 text-white hover:bg-slate-800">
+                        Learn more
+                        <svg class="three-col-button-icon three-col-icon-nudge-right" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"></path></svg>
+                    </a>
+                </div>
+            </div>
+        </article>
+
+        <article class="three-col-card">
+            <div class="three-col-image"><img src="../assets/img/project-crypto-wallet.jpg" alt="placeholder image" loading="lazy" decoding="async"></div>
+            <div class="three-col-card-body">
+                <h3 class="text-black font-bold">Crypto Wallet</h3>
+                <p class="text-black">A dark-themed responsive single-page website for a fictitious crypto wallet.</p>
+                <div class="three-col-buttons">
+                    <a href="crypto-wallet/index.html" class="three-col-button rounded-lg bg-slate-900 text-white hover:bg-slate-800">
+                        Learn more
+                        <svg class="three-col-button-icon three-col-icon-nudge-right" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"></path></svg>
+                    </a>
+                </div>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+
+    </main>
+
+
+
+</body></html>
