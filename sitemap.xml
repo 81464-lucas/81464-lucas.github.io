@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <url>
+       <loc>https://81464-lucas.github.io/</loc>
+       <lastmod>2026-12-20T19:14:49+00:00</lastmod>
+       <priority>1.0000</priority>
+  </url>
+  <url>
+       <loc>https://81464-lucas.github.io/index.html</loc>
+       <lastmod>2026-12-20T19:14:49+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://81464-lucas.github.io/portfolio/index.html</loc>
+       <lastmod>2026-12-20T19:14:49+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://81464-lucas.github.io/store/index.html</loc>
+       <lastmod>2026-12-20T19:14:49+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://81464-lucas.github.io/contact/index.html</loc>
+       <lastmod>2026-12-20T19:14:49+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://81464-lucas.github.io/portfolio/crypto-wallet/index.html</loc>
+       <lastmod>2026-12-20T19:14:49+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://81464-lucas.github.io/portfolio/fashion/index.html</loc>
+       <lastmod>2026-12-20T19:14:49+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://81464-lucas.github.io/portfolio/smoothies/index.html</loc>
+       <lastmod>2026-12-20T19:14:49+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://81464-lucas.github.io/privacy.html</loc>
+       <lastmod>2026-12-20T19:14:49+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+</urlset>
