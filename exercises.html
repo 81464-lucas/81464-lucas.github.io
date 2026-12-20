@@ -4,29 +4,48 @@
     <!-- Lucas Ignacio Esparza Monroy 81464 -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Home Page</title>
-
-<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>The Lucas | Front-end Developer Home Page</title>
+    <meta name="description" content="Home page of Lucas Esparza, a front-end developer in Dublin. Explore my web design exercises and projects.">
 
     <link rel="apple-touch-icon" sizes="180x180" href="assets/img/favicons/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicons/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicons/favicon-16x16.png">
     <link rel="manifest" href="assets/img/favicons/site.webmanifest">
 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
     <style>
+        body {
+            font-family: 'Nunito', system-ui, sans-serif;
+            background-color: #F4FBE8;
+            color: #0B4F0F;
+        }
+
         section {
             padding: 2rem 9% 42px;
+            background-color: #F4FBE8;
         }
 
         h1, h2 {
-        
-            font-weight: 700;
+            font-family: 'Fredoka', 'Nunito', sans-serif;
+            font-weight: 600;
+            color: #0B4F0F;
         }
 
         section h1 {
             font-size: 3.75rem;
             text-align: center;
             margin: 0 0 2rem;
+        }
+
+        section h2 {
+            font-size: 1.25rem;
+            line-height: 1.75;
+            margin-bottom: 1.25rem;
         }
 
         section p {
@@ -36,9 +55,43 @@
             text-align: justify;
         }
 
-        section img {
+        a {
+            color: #0B4F0F;
+            text-decoration: underline;
+            text-decoration-color: #8CE000;
+            text-decoration-thickness: 3px;
+        }
+
+        a:hover {
+            background-color: #8CE000;
+            color: #0B4F0F;
+        }
+
+        .site-header {
+            background-color: #F4FBE8;
+            border-bottom: 4px solid #8CE000;
+            padding: 0.75rem 9%;
+            min-height: 64px;
+            display: flex;
+            align-items: center;
+        }
+
+        .site-header a:hover {
+            background-color: transparent;
+        }
+
+        .site-header img {
             display: block;
-            max-width: 100%;
+            width: 200px;
+            height: 40px;
+            margin: 0;
+            border-radius: 0;
+            object-fit: contain;
+        }
+
+        section img.hero-img {
+            display: block;
+            width: 100%;
             height: auto;
             margin: 1.25rem auto;
             border-radius: 25px;
@@ -49,13 +102,28 @@
                 padding: 3% 20%;
             }
 
+            .site-header {
+                padding: 0.75rem 20%;
+            }
+
             section h1 {
                 font-size: 4.5rem;
+            }
+
+            section h2 {
+                font-size: 1.5rem;
             }
 
             section p {
                 font-size: 1.25rem;
                 line-height: 2rem;
+            }
+
+            section img.hero-img {
+                width: 900px;
+                max-width: 100%;
+                aspect-ratio: 3 / 2;
+                object-fit: cover;
             }
         }
 
@@ -65,57 +133,34 @@
             }
         }
     </style>
-
-    <style type="text/tailwindcss">
-    body {
-        @apply bg-slate-100 text-slate-800;
-    }
-
-    section {
-        @apply bg-slate-100;
-    }
-
-    h1, h2 {
-        @apply text-blue-900;
-    }
-
-    a {
-        @apply text-blue-800 underline;
-    }
-
-    a:hover {
-        @apply text-purple-800;
-    }
-</style>
-
- <!-- Lucas Esparza 81464 -->
-
 </head>
 
-
-
 <body>
+    <header class="site-header">
+        <a href="index.html"><img src="assets/img/logo-The-Lucas.png" alt="The Lucas logo" width="200" height="40"></a>
+    </header>
+
     <section>
-        
-    <h1>Welcome to My Home Page</h1>
-    <h2>This is a simple HTML page that serves as the home page for my website. Here, you can find information about me, my interests, and links to other pages on my site.</h2>
-    
-    <img src="assets/img/yo.jpg" alt="Home Page Image" width="600" height="400">
+        <h1>Welcome to My Home Page</h1>
+        <h2>This is a simple HTML page that serves as the home page for my website. Here, you can find information about me, my interests, and links to other pages on my site.</h2>
 
-    <p><a href="exercises/page-1.html">A Tale of Two Cities</a></p>
-    <p><a href="exercises/page-2.html">Purple Rain</a></p>
-    <p><a href="exercises/page-3.html">Big heading and smaller sub-heading</a></p>
-    <p><a href="exercises/page-4.html">Vincent van Gogh</a></p>
-    <p><a href="exercises/page-5.html">Ireland's Top Five Visitor Attractions</a></p>
-    <p><a href="exercises/hero-text.html">Hero block with animated text</a></p> 
-    <p><a href="exercises/hero-image.html">Hero block with background image</a></p>
-    <p><a href="exercises/hero-video.html">Hero block with background video</a></p>
-    <p><a href="exercises/soccer.html">The World's Top Three Soccer Players</a></p>
-    <p><a href="exercises/laptops.html">Three Top-Selling Laptop Computers</a></p>
-    
+        <img class="hero-img"
+             src="assets/img/yo.jpg"
+             srcset="assets/img/yo-480.jpg 480w, assets/img/yo.jpg 900w"
+             sizes="(min-width: 768px) 900px, 100vw"
+             alt="Cartoon turtle developer working at a desk"
+             width="900" height="600">
 
-
-  
+        <p><a href="exercises/page-1.html">A Tale of Two Cities</a></p>
+        <p><a href="exercises/page-2.html">Purple Rain</a></p>
+        <p><a href="exercises/page-3.html">Big heading and smaller sub-heading</a></p>
+        <p><a href="exercises/page-4.html">Vincent van Gogh</a></p>
+        <p><a href="exercises/page-5.html">Ireland's Top Five Visitor Attractions</a></p>
+        <p><a href="exercises/hero-text.html">Hero block with animated text</a></p>
+        <p><a href="exercises/hero-image.html">Hero block with background image</a></p>
+        <p><a href="exercises/hero-video.html">Hero block with background video</a></p>
+        <p><a href="exercises/soccer.html">The World's Top Three Soccer Players</a></p>
+        <p><a href="exercises/laptops.html">Three Top-Selling Laptop Computers</a></p>
     </section>
 </body>
 </html>
